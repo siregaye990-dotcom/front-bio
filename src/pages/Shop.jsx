@@ -1,13 +1,13 @@
 // src/pages/Shop.jsx
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { FiPlus, FiCheck, FiLock, FiInfo } from 'react-icons/fi'
-import { FaLeaf, FaStar, FaWhatsapp } from 'react-icons/fa'
+import { FiPlus, FiCheck, FiInfo } from 'react-icons/fi'
+import { FaLeaf, FaStar } from 'react-icons/fa'
 import { GiMortar } from 'react-icons/gi'
 import toast from 'react-hot-toast'
 import { useCart } from '../context/CartContext'
 import { useCurrency } from '../context/CurrencyContext'
-import { PRICES, WHATSAPP_NUMBER } from '../utils/products'
+import { PRICES } from '../utils/products'
 import useProducts from '../hooks/useProducts'
 import SearchBar from '../components/SearchBar'
 import ProductSkeleton from '../components/ProductSkeleton'
@@ -18,7 +18,7 @@ import styles from './Shop.module.css'
 const TAG_ICONS = [<FaLeaf size={8}/>, <FaStar size={8}/>, <GiMortar size={8}/>]
 
 export default function Shop() {
-  const { items, subtotal, total, addItem, updateQty, removeItem, clear } = useCart()
+  const { addItem } = useCart()
   const { getPrice } = useCurrency()
   const [selSize, setSelSize] = useState({ 1: '500g', 2: '500g', 3: '500g' })
   const [qty, setQty]         = useState({ 1: 1, 2: 1, 3: 1 })

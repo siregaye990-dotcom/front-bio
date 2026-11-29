@@ -1,7 +1,7 @@
 // src/pages/ProductDetail.jsx
 import { useState } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
-import { FiArrowLeft, FiPlus, FiCheck, FiTruck } from 'react-icons/fi'
+import { FiArrowLeft, FiPlus, FiCheck } from 'react-icons/fi'
 import { FaStar, FaLeaf } from 'react-icons/fa'
 import { MdBolt } from 'react-icons/md'
 import { GiAfrica } from 'react-icons/gi'

@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { FiArrowRight, FiShoppingCart } from 'react-icons/fi'
-import { FaLeaf, FaTruck, FaStar, FaWhatsapp } from 'react-icons/fa'
+import { FaLeaf, FaStar, FaWhatsapp } from 'react-icons/fa'
 import { GiWheat, GiMortar } from 'react-icons/gi'
 import { MdBolt } from 'react-icons/md'
 import { WHATSAPP_NUMBER, PRICES } from '../utils/products'

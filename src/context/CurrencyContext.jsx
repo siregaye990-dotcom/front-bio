@@ -36,7 +36,7 @@ export const CurrencyProvider = ({ children }) => {
 
   const getPrice = useMemo(() => (amount, targetCurrency = currency) => {
     return formatPrice(amount, targetCurrency);
-  }, [formatPrice]);
+  }, [currency, formatPrice]);
 
   return (
     <CurrencyContext.Provider value={{ currency, setCurrency, getPrice, formatPrice, CURRENCIES }}>
