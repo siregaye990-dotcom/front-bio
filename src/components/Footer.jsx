@@ -42,7 +42,7 @@ export default function Footer() {
               <FaInstagram size={16} />
             </a>
             <a
-              href="https://facebook.com/sweetbio.senegal"
+              href="https://www.facebook.com/share/1F1nQiGwhF/?mibextid=wwXIfr"
               target="_blank" rel="noreferrer"
               className={`${styles.social} ${styles.fb}`}
               aria-label="Facebook"
